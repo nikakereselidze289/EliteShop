@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Fashion - პრეზენტაციული მაღაზია</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Elite Fashion 👗</div>
+        <nav>
+            <a href="#">მთავარი</a>
+            <a href="#products">პროდუქტები</a>
+            <a href="#contact">კონტაქტი</a>
+        </nav>
+        <div class="header-controls">
+            <div class="cart-icon" onclick="toggleCart()">🛍️ <span id="cart-count">0</span></div>
+            <button id="mode-toggle" onclick="toggleMode()">🌙</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="overlay"></div>
+        <h1>სტილი იწყება აქედან</h1>
+        <p>ყველაზე მოდური ტანსაცმელი საუკეთესო ფასად</p>
+        <a href="#products" class="btn">შეიძინე ახლავე</a>
+    </section>
+
+    <section id="products" class="products">
+        <h2>ახალი კოლექცია</h2>
+        <div class="filters">
+            <button onclick="filterCategory('all')">ყველა</button>
+            <button onclick="filterCategory('კაცები')">კაცები</button>
+            <button onclick="filterCategory('ქალები')">ქალები</button>
+            <button onclick="filterCategory('ბავშვები')">ბავშვები</button>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>დაგვიკავშირდი</h2>
+        <p>📍 თბილისი | ☎️ 555 55 55 55 | ✉️ elite@fashion.ge</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Elite Fashion | შექმნილია ნიკოლოზ კერესელიძის მიერ</p>
+    </footer>
+
+    <div class="cart-panel" id="cart-panel">
+        <h3>შენი კალათა</h3>
+        <div id="cart-items"></div>
+        <div class="cart-total">ჯამი: <span id="cart-total">0 ₾</span></div>
+        <button class="checkout-btn" onclick="checkout()">გადახდა</button>
+        <button class="close-btn" onclick="toggleCart()">დახურვა</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
